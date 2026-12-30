@@ -14,16 +14,16 @@
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| **[Mirrora](https://github.com/pjraowarrior021-gif/mirrora)** | Local-first Android & desktop mirroring hub with TLS 1.3 security and an encrypted vault. | Tauri 2 · React 19 · Rust |
-| **[FolioPress](https://github.com/pjraowarrior021-gif/AI-resume-builder)** | AI resume tailoring and print studio with 30 ATS-safe templates, cover letters, and a job tracker. | React 19 · FastAPI · Rust |
-| **[FolioForge 3D](https://github.com/pjraowarrior021-gif/my-portfolio-website)** | Browser-based portfolio studio with 32 WebGL templates and one-click HTML/ZIP/PDF export. | React 19 · Three.js · WASM |
-| **[WhatsApp AI Assistant](https://github.com/pjraowarrior021-gif/whatsapp-ai-assistant)** | Privacy-first WhatsApp bot and optional group manager with zero permanent message storage. | Node.js · Express · Gemini |
-| **[Graphify Repos](https://github.com/pjraowarrior021-gif/graphify-repos)** | Interactive knowledge graph mapping how all of my public repositories connect. | Graphify · Cytoscape.js |
+| **[Mirrora](https://github.com/pjraowarrior021-gif/Mirrora)** | Local-first Android & desktop mirroring hub with TLS 1.3 security and an encrypted vault. | Tauri 2 · React 19 · Rust |
+| **[FolioPress](https://github.com/pjraowarrior021-gif/AI-Resume-Builder)** | AI resume tailoring and print studio with 30 ATS-safe templates, cover letters, and a job tracker. | React 19 · FastAPI · Rust |
+| **[FolioForge 3D](https://github.com/pjraowarrior021-gif/My-Portfolio-Website)** | Browser-based portfolio studio with 32 WebGL templates and one-click HTML/ZIP/PDF export. | React 19 · Three.js · WASM |
+| **[WhatsApp AI Assistant](https://github.com/pjraowarrior021-gif/WhatsApp-AI-Assistant)** | Privacy-first WhatsApp bot and optional group manager with zero permanent message storage. | Node.js · Express · Gemini |
+| **[Graphify Repos](https://github.com/pjraowarrior021-gif/Graphify-Repos)** | Interactive knowledge graph mapping how all of my public repositories connect. | Graphify · Cytoscape.js |
 
 ## Early projects
 
 - **[Pizza Place](https://github.com/pjraowarrior021-gif/My-First-Website)** — My very first responsive static landing page built with plain HTML and CSS.
-- **[My-Repo](https://github.com/pjraowarrior021-gif/My-repo)** — My first GitHub repository, a minimal C `Hello, World!` program compiled with GCC.
+- **[My-Repo](https://github.com/pjraowarrior021-gif/My-Repo)** — My first GitHub repository, a minimal C `Hello, World!` program compiled with GCC.
 
 ## Tools I reach for
 
